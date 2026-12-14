@@ -1,0 +1,34 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+backend/data/
+backend/.env
+backend/secrets/
+.pytest_cache/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/google-services.json
+android/.kotlin/
+*.iml
+.idea/
+.cxx/
+captures/
+*.hprof
+
+# Artefactos de build / firma
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# QR de distribución
+qr-juntos.png
+
+.DS_Store

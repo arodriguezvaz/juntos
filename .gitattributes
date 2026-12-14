@@ -1,0 +1,16 @@
+# Normalización de finales de línea: en el repo siempre LF
+* text=auto
+
+# Scripts por plataforma
+*.bat text eol=crlf
+gradlew text eol=lf
+*.sh text eol=lf
+
+# Binarios: no intentar diff/merge línea a línea
+*.jar binary
+*.png binary
+
+# Wrapper de Gradle: generado, ocultar en diffs y stats
+gradle/wrapper/** linguist-generated=true
+gradlew linguist-generated=true
+gradlew.bat linguist-generated=true

@@ -1,0 +1,8 @@
+# Copiar a ~/.config/rclone/rclone.conf en el servidor OCI (chmod 600)
+[r2]
+type = s3
+provider = Cloudflare
+access_key_id = TU_R2_ACCESS_KEY_ID
+secret_access_key = TU_R2_SECRET_ACCESS_KEY
+endpoint = https://TU_ACCOUNT_ID.r2.cloudflarestorage.com
+acl = private

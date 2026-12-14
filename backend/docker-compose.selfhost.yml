@@ -1,0 +1,13 @@
+# Instancia self-hosted independiente por pareja: sin red externa "proxy".
+# Uso: cp .env.example .env && docker compose -f docker-compose.selfhost.yml up -d --build
+services:
+  juntos-api:
+    build: .
+    container_name: juntos-api
+    env_file: .env
+    ports:
+      - "127.0.0.1:8010:8000"
+    volumes:
+      - ./data:/app/data
+      - ./secrets:/app/secrets:ro
+    restart: unless-stopped
